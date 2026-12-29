@@ -1,11 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, CalendarDays, Camera, Landmark, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, CalendarDays, Camera, Landmark, Sparkles } from "lucide-react";
 import { UpdatesSection } from "@/components/UpdatesSection";
 import { EventsSection } from "@/components/EventsSection";
 import { PhotoGallerySection } from "@/components/PhotoGallerySection";
 import { BranchesSection } from "@/components/BranchesSection";
-import { HISTORY_INTRO } from "@/data/history";
+import { aboutUs, HISTORY_INTRO } from "@/data/history";
 
 export default function HomePage() {
   return (
@@ -88,10 +88,38 @@ export default function HomePage() {
       {/* Recent Photo Gallery */}
       <PhotoGallerySection mode="home" />
 
-      {/* Our Roots: Ninety Six, SC Callout */}
-      <section aria-labelledby="roots-callout-heading" className="pb-14 sm:pb-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="relative overflow-hidden rounded-3xl border-2 border-antique-gold bg-white p-6 shadow-card sm:p-10">
+      {/* About Us & Our Roots: Ninety Six, SC */}
+      <section aria-labelledby="about-us-heading" className="pb-14 sm:pb-16">
+        <div className="mx-auto max-w-7xl space-y-6 px-4 sm:px-6 lg:px-8">
+          {/* About Us Feature Card */}
+          <div className="relative overflow-hidden rounded-3xl border-2 border-antique-gold bg-parchment p-7 shadow-card sm:p-10">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -left-20 -top-20 h-60 w-60 rounded-full bg-royal-purple/5 blur-3xl"
+            />
+            <div className="relative mx-auto max-w-4xl text-center">
+              <p className="inline-flex items-center gap-1.5 rounded-full border border-antique-gold/60 bg-white px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-antique-gold-dark">
+                <BookOpen className="h-3.5 w-3.5" />
+                {aboutUs.eyebrow}
+              </p>
+              <h2
+                id="about-us-heading"
+                className="mt-3 font-serif text-3xl font-bold text-royal-purple sm:text-4xl"
+              >
+                {aboutUs.heading}
+              </h2>
+              <div className="mx-auto my-4 h-0.5 w-24 bg-antique-gold" />
+              <p className="text-sm leading-relaxed text-charcoal/90 sm:text-base sm:leading-8">
+                {aboutUs.body}
+              </p>
+              <p className="mt-5 text-xs font-semibold uppercase tracking-[0.22em] text-royal-purple/80">
+                {aboutUs.locationTag}
+              </p>
+            </div>
+          </div>
+
+          {/* Our Roots: Ninety Six, SC Callout */}
+          <div className="relative overflow-hidden rounded-3xl border border-card-border bg-white p-6 shadow-card sm:p-10">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-antique-gold/10 blur-2xl"

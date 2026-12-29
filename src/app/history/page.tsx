@@ -4,6 +4,7 @@ import Image from "next/image";
 import {
   ArrowRight,
   Award,
+  BookOpen,
   Compass,
   Crown,
   Landmark,
@@ -12,6 +13,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import {
+  aboutUs,
   HERO_STATS,
   HISTORY_INTRO,
   LOCAL_LANDMARKS,
@@ -137,6 +139,37 @@ export default function HistoryPage() {
             <div>
               <p className="font-semibold text-royal-purple">Local Highlights</p>
               <p className="mt-0.5 leading-relaxed">{TOWN_SNAPSHOT.highlights}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About Us Lead-In Intro Section */}
+      <section aria-labelledby="history-about-heading" className="pt-14 sm:pt-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="relative overflow-hidden rounded-3xl border-2 border-antique-gold bg-white p-7 shadow-card sm:p-10">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-antique-gold/10 blur-3xl"
+            />
+            <div className="relative max-w-4xl">
+              <p className="inline-flex items-center gap-1.5 rounded-full border border-antique-gold/50 bg-parchment px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-antique-gold-dark">
+                <BookOpen className="h-3.5 w-3.5" />
+                {aboutUs.eyebrow}
+              </p>
+              <h2
+                id="history-about-heading"
+                className="mt-3 font-serif text-3xl font-bold text-royal-purple sm:text-4xl"
+              >
+                {aboutUs.heading}
+              </h2>
+              <div className="my-4 h-0.5 w-24 bg-antique-gold" />
+              <p className="text-sm leading-relaxed text-charcoal/90 sm:text-base sm:leading-8">
+                {aboutUs.body}
+              </p>
+              <p className="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-royal-purple/80">
+                {aboutUs.locationTag}
+              </p>
             </div>
           </div>
         </div>

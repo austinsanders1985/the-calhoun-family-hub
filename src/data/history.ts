@@ -30,6 +30,13 @@ export interface NotablePerson {
   description: string;
 }
 
+export const aboutUs = {
+  heading: "About Us",
+  eyebrow: "Our Lineage & Purpose",
+  locationTag: "Ninety Six, South Carolina 29666",
+  body: "The descendants of John Calvin Calhoun and Adeline Calhoun are a determined group committed to keeping the lineage of these remarkable individuals known to those who desire to understand where they come from, how their culture and character were shaped, and the historical context of their being in this world. This site hopes to shed light on the lost or forgotten history of our lineage and the strength this name carries in the lives of all who continue the legacy of the Calhoun Family from Ninety Six, South Carolina, 29666.",
+};
+
 export const HISTORY_INTRO = {
   eyebrow: "Ancestral Anchor • Greenwood County, SC",
   heading: "Our Roots in Ninety Six, South Carolina",
