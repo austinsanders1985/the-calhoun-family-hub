@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#FAF7EE"/>
+  <!-- Quilt Patchwork Grid -->
+  <rect x="60" y="50" width="170" height="150" fill="#4B1C6F"/>
+  <rect x="230" y="50" width="170" height="150" fill="#C8A03F"/>
+  <rect x="400" y="50" width="170" height="150" fill="#123985"/>
+  <rect x="570" y="50" width="170" height="150" fill="#4B1C6F"/>
+
+  <rect x="60" y="200" width="170" height="150" fill="#123985"/>
+  <rect x="230" y="200" width="170" height="150" fill="#4B1C6F"/>
+  <rect x="400" y="200" width="170" height="150" fill="#C8A03F"/>
+  <rect x="570" y="200" width="170" height="150" fill="#123985"/>
+
+  <rect x="60" y="350" width="170" height="160" fill="#C8A03F"/>
+  <rect x="230" y="350" width="170" height="160" fill="#123985"/>
+  <rect x="400" y="350" width="170" height="160" fill="#4B1C6F"/>
+  <rect x="570" y="350" width="170" height="160" fill="#C8A03F"/>
+
+  <!-- Stitching -->
+  <rect x="60" y="50" width="680" height="460" stroke="#FAF7EE" stroke-width="4" stroke-dasharray="8 8"/>
+  <rect x="190" y="210" width="420" height="140" rx="10" fill="#FAF7EE" fill-opacity="0.94" stroke="#C8A03F" stroke-width="3"/>
+  <text x="400" y="272" text-anchor="middle" fill="#4B1C6F" font-family="Georgia, serif" font-size="28" font-weight="bold">1954 HERITAGE QUILT</text>
+  <text x="400" y="310" text-anchor="middle" fill="#123985" font-family="Georgia, serif" font-size="16" letter-spacing="3">ORANGEBURG, SOUTH CAROLINA</text>
+</svg>

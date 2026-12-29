@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="600" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C275C"/>
+      <stop offset="60%" stop-color="#123985"/>
+      <stop offset="100%" stop-color="#4B1C6F"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg5)"/>
+  <rect x="24" y="24" width="552" height="672" rx="12" stroke="#C8A03F" stroke-opacity="0.6" stroke-width="2"/>
+  <!-- Graduation Cap Emblem -->
+  <polygon points="300,190 450,255 300,320 150,255" fill="#C8A03F" fill-opacity="0.88" stroke="#FAF7EE" stroke-width="2"/>
+  <path d="M210 285 L210 355 Q300 398 390 355 L390 285" fill="#361252" stroke="#DFBE6A" stroke-width="2"/>
+  <line x1="425" y1="268" x2="425" y2="368" stroke="#DFBE6A" stroke-width="4"/>
+  <circle cx="425" cy="376" r="10" fill="#DFBE6A"/>
+  <text x="300" y="485" text-anchor="middle" fill="#FAF7EE" font-family="Georgia, serif" font-size="28" letter-spacing="2">DR. MAYA CALHOUN</text>
+  <text x="300" y="528" text-anchor="middle" fill="#DFBE6A" font-family="Georgia, serif" font-size="18" letter-spacing="3">CLASS OF 2026 • M.D.</text>
+  <text x="300" y="620" text-anchor="middle" fill="#FAF7EE" fill-opacity="0.8" font-family="Georgia, serif" font-size="15" letter-spacing="4">EAST BRANCH • WASHINGTON, DC</text>
+</svg>

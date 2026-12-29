@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7EE"/>
+      <stop offset="48%" stop-color="#F2DFB4"/>
+      <stop offset="100%" stop-color="#4B1C6F"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#sky2)"/>
+  <circle cx="300" cy="245" r="95" fill="#C8A03F" fill-opacity="0.35"/>
+  <circle cx="300" cy="245" r="64" fill="#FAF7EE" fill-opacity="0.72"/>
+  <!-- Live Oak Canopy -->
+  <ellipse cx="170" cy="260" rx="140" ry="85" fill="#2A1B3D" fill-opacity="0.72"/>
+  <ellipse cx="430" cy="260" rx="140" ry="85" fill="#1C2E5A" fill-opacity="0.72"/>
+  <ellipse cx="300" cy="215" rx="170" ry="95" fill="#361252" fill-opacity="0.78"/>
+  <!-- Spanish Moss -->
+  <path d="M130 320 Q125 380 138 430 M205 305 Q198 370 212 420 M395 305 Q402 370 388 420 M470 320 Q476 385 464 435" stroke="#DFBE6A" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+  <!-- Trunk & Ground -->
+  <path d="M275 300 Q290 420 240 540 L360 540 Q310 420 325 300 Z" fill="#231F20" fill-opacity="0.72"/>
+  <path d="M0 535 Q300 495 600 535 L600 720 L0 720 Z" fill="#361252"/>
+  <rect x="24" y="24" width="552" height="672" rx="12" stroke="#C8A03F" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="300" y="610" text-anchor="middle" fill="#FAF7EE" font-family="Georgia, serif" font-size="26" letter-spacing="2">LOWCOUNTRY ROOTS</text>
+  <text x="300" y="648" text-anchor="middle" fill="#DFBE6A" font-family="Georgia, serif" font-size="16" letter-spacing="4">SOUTH CAROLINA • EST. 1894</text>
+</svg>

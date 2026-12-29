@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#123985"/>
+      <stop offset="55%" stop-color="#4B1C6F"/>
+      <stop offset="100%" stop-color="#A47F2A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg4)"/>
+  <!-- Sunset over Pacific -->
+  <circle cx="400" cy="285" r="105" fill="#DFBE6A" fill-opacity="0.45"/>
+  <circle cx="400" cy="285" r="70" fill="#FAF7EE" fill-opacity="0.8"/>
+  <path d="M0 320 Q200 295 400 320 T800 320 L800 560 L0 560 Z" fill="#0C275C" fill-opacity="0.72"/>
+  <path d="M0 365 Q200 345 400 365 T800 365 L800 560 L0 560 Z" fill="#123985" fill-opacity="0.78"/>
+  <rect x="24" y="24" width="752" height="512" rx="12" stroke="#DFBE6A" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="400" y="128" text-anchor="middle" fill="#FAF7EE" font-family="Georgia, serif" font-size="30" letter-spacing="3">PACIFIC COAST THANKSGIVING</text>
+  <text x="400" y="472" text-anchor="middle" fill="#DFBE6A" font-family="Georgia, serif" font-size="18" letter-spacing="4">WEST BRANCH • PASADENA, CA</text>
+</svg>
